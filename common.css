@@ -1,0 +1,122 @@
+body {
+	background-color: black;
+	font-family: squareNow;
+	color: #fafeff;
+}
+
+nav a{
+	font-size: 15px;
+	margin-left: 20px;
+}
+
+a {
+	color: #fafeff;
+	text-decoration: none;
+}
+
+#seperator {
+	margin:auto;
+	width: 95%;
+	height: 2px;
+	margin-left: 2.5%;
+	padding-bottom: 5px;
+}
+
+#content {
+	margin:auto;
+	width: 80%;
+	background-color: #0f0f0e;
+	margin-top: 10px;
+	font-size: 15px;
+	transition: width 0.5s;
+}
+
+@media only screen and (max-width : 600px) {
+	#content {
+		width: 95%;
+	}
+}
+
+#tabbuttonholder {
+	display: flex;
+	justify-content: center;
+}
+
+.tabbutton {
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+  font-size: 17px;
+  background-color: #f0f0f0;
+}
+
+.tabbutton:hover {
+	background-color: #f0f0f0;
+}
+
+#tabbutton1 {
+	border-radius: 20px 0 0 20px;
+	background-color: #b3b3b3;
+}
+
+#tabbutton8 {
+	border-radius: 0 20px 20px 0;
+}
+
+.tab {
+	display: none;
+	margin-left: 2.5%;
+}
+
+.tabcontent {
+	display: flex;
+	margin-bottom: 20px;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+#tab1 {
+	display: block;
+}
+
+img {
+	height: 200px;
+	margin: 20px;
+	border-radius: 10px;
+}
+
+#tab8 img {
+	width: 100%;
+	height: 100%;
+}
+
+p {
+	width: 400px;
+	margin: 0;
+}
+
+.title h1 {
+	margin-left: 10%;
+	margin-bottom: 0px;
+	color: #2496f2;
+}
+
+.title h2 {
+	margin-left: 12%;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	color: #145182;
+}
+
+.note {
+	font-size: 10px;
+	margin-left: 10px;
+	margin-bottom: 0px;
+}
+
+a {
+	text-decoration: underline;
+}
